@@ -14,6 +14,7 @@ básico y documentando el proceso.
 - [Estructura del repositorio](#estructura-del-repositorio)
 - [Mejoras implementadas](#mejoras-implementadas)
 - [Cómo visualizar el proyecto](#cómo-visualizar-el-proyecto)
+- [Control de versiones](#control-de-versiones)
 - [Autor](#autor)
 
 ## Descripción del proyecto
@@ -45,6 +46,11 @@ tarea1/
    git clone https://github.com/AlbertoRodriguez84/tarea1_mop
    ```
 2. Abrir el archivo `index.html`.
+
+## Control de versiones
+- **Utilidad de Git:** Git es una herramienta de control de versiones que se emplea mucho en desarrollo. Permite registrar todo el historial de cambios y volver a un estado anterior si hay cualquier error o problema.
+- **Diferencia entre Git y Github:** Git es la propia herramienta instalada en el ordenador y Github es la plataforma en la nube donde se alojan los repositorios remotos, facilitando el trabajo colaborativo.
+- **Ventajas de trabajar mediante ramas:** Permiten poder seguir desarrollando y probando nuevas funcionalidades sin comprometer la versión estable (rama `main`) para luego introducir los cambios de manera controlada.
 
 ## Autor
 
